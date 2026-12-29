@@ -1,6 +1,6 @@
 /* Stadiumgoer — loads in the <head> of every page. */
 window.SG_CONFIG = {
-  gtm: '',            /* Google tag (Analytics) */
+  gtm: 'GTM-NR52SRRZ', /* Google tag (Analytics) */
   scripts: []         /* Mowplayer tags */
 };
 (function (c, w, d) {
